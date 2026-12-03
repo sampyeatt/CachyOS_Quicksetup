@@ -6,10 +6,10 @@ hl.monitor({
 })
 
 hl.monitor({
-    output   = "DP-2",
-    mode     = "3440x1440@239.98Hz",
-    position = "0x0",
-    scale    = "1",
+	output   = "DP-2",
+	mode     = "3440x1440@239.98Hz",
+	position = "0x0",
+	scale    = "1",
 })
 
 hl.monitor({

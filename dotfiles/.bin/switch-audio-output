@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+
+outputs=(95 103)
+presets=(NovaPro Eris3-5)
+current=$(wpctl status | awk '/\*.*[0-9]+\./ {gsub(/\./, "", $3); print $3; exit}')
+
+next=0
+for i in "${!outputs[@]}"; do
+	if [[ "${outputs[$i]}" == "$current" ]]; then
+		next=$(( (i + 1) % ${#outputs[@]} ))
+		break
+	fi
+done
+
+wpctl set-default "${outputs[$next]}" | easyeffects -l "${presets[$next]}"

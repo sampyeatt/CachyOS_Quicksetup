@@ -1,7 +1,7 @@
 # ── General ───────────────────────────────────────────────────────────────────
 
- language = "en-US"        # UI language; defaults to $LC_MESSAGES / $LANG
- region   = "en-IT"        # date format + unit system; defaults to $LC_TIME / $LANG
+language = "en-US"        # UI language; defaults to $LC_MESSAGES / $LANG
+region   = "en-IT"        # date format + unit system; defaults to $LC_TIME / $LANG
 # outputs = "All"            # "All" (default), "Active", or { Targets = ["eDP-1"] }
 position = "Top"             # "Top" (default) or "Bottom"
 # layer = "Bottom"           # "Bottom" (default), "Top", or "Overlay"
@@ -119,7 +119,7 @@ alert_threshold = 85
 clock_format = "%a %d %b %R"
 # formats = [ "%a %d %b %R", "%Y-%m-%d %H:%M:%S", "%H:%M:%S" ]
 # timezones = [ "UTC", "America/New_York", "Europe/London" ]
- weather_location = { City = "St. Louis" }
+weather_location = { City = "St. Louis" }
 # weather_location = { Coordinates = [40.7128, -74.0060] }
 # weather_location = "Current"
 weather_indicator = "IconAndTemperature"  # (default), "Icon", or "None"

@@ -1,6 +1,8 @@
 hl.on("hyprland.start", function ()
+	hl.exec_cmd("systemctl --user start hyprpolkitagent")
 	hl.exec_cmd("ashell --config-path ~/.config/hypr/ashell/config.toml")
 	hl.exec_cmd("awww-daemon")
 	hl.exec_cmd("protonvpn connect")
 	hl.exec_cmd("easyeffects -w --service-mode")
+	hl.exec_cmd("wpctl set-default 103 | easyeffects -l Eris3-5")
 end)

@@ -56,7 +56,7 @@ hl.config({
 
         col = {
             active_border = { colors = {"rgba(105,53,156,1)", "rgba(0,65,106,1)"}, angle = 45 },
-	        inactive_border = "rgba(595959aa)",
+            inactive_border = "rgba(595959aa)",
         },
 
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
@@ -186,7 +186,7 @@ hl.config({
         kb_model   = "",
         kb_options = "",
         kb_rules   = "",
-	accel_profile = "flat",
+        accel_profile = "flat",
 
         follow_mouse = 1,
 
@@ -235,7 +235,7 @@ local suppressMaximizeRule = hl.window_rule({
 
     suppress_event = "maximize",
 })
- suppressMaximizeRule:set_enabled(false)
+suppressMaximizeRule:set_enabled(false)
 
 hl.window_rule({
     -- Fix some dragging issues with XWayland
