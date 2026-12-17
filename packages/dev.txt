@@ -1,10 +1,6 @@
 # Development toolchains and tools.
 android-tools
 arduino-language-server
-bun
-dbeaver
 npm
-python-setuptools
-putty
 qmk
 rustup

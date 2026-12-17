@@ -1,8 +1,6 @@
 # Graphical applications.
-freecad
 libreoffice-fresh
 proton-vpn-cli
-proton-vpn-gtk-app
 spotify-launcher
-vlc-plugins-all
 zen-browser-bin
+easyeffects

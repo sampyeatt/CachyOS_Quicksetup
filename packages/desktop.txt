@@ -1,6 +1,0 @@
-# Desktop bits beyond the stock CachyOS KDE session, plus fonts.
-ffmpegthumbs
-kdegraphics-thumbnailers
-
-awesome-terminal-fonts
-ttf-meslo-nerd

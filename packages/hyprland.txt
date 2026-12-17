@@ -7,9 +7,6 @@ awww                          # wallpaper daemon, started in autostart.lua
 hyprlauncher                  # `launcher` in keybinds.lua/programs.lua
 playerctl                     # media keys in keybinds.lua
 ashell                        # status bar in keybinds.lua
-
-# Already covered elsewhere, listed there:
-#   alacritty (stock), dolphin (stock KDE), easyeffects (media.txt),
-#   proton-vpn-cli / zen-browser-bin / spotify-launcher (apps.txt),
-#   steam (gaming.txt), webstorm (via jetbrains-toolbox, aur.txt),
-#   rose-pine-hyprcursor (aur.txt)
+hyprlock
+hyprpolkitagent
+hyprqt6engine
