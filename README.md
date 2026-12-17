@@ -50,6 +50,12 @@ both; `aur.txt` just keeps the AUR ones together.
 The lists deliberately contain **only what CachyOS does not already give you**.
 Don't re-add stock packages, because a fresh install already has them.
 
+The exception is `packages/arch-base.txt`: things CachyOS ships but plain Arch
+doesn't (terminal, file manager, PipeWire, login manager, fonts). The installer
+only uses it when `/etc/os-release` doesn't say `ID=cachyos`. On plain Arch you
+also need to enable the `[multilib]` repo in `/etc/pacman.conf` for `steam`, and
+run `sudo systemctl enable sddm` afterwards.
+
 To find what you've installed since the last sync:
 
 ```sh

@@ -62,7 +62,20 @@ else
 fi
 
 info "packages"
-mapfile -t pkgs < <(for f in "$SETUP_ROOT"/packages/*.txt; do read_list "$f"; done | sort -u)
+# packages/arch-base.txt holds what CachyOS ships but plain Arch doesn't.
+is_cachyos=0
+if [[ -r /etc/os-release ]] && grep -qx 'ID=cachyos' /etc/os-release; then
+    is_cachyos=1
+fi
+lists=()
+for f in "$SETUP_ROOT"/packages/*.txt; do
+    if [[ $(basename "$f") == arch-base.txt && $is_cachyos == 1 ]]; then
+        skip "arch-base.txt (CachyOS already has these)"
+        continue
+    fi
+    lists+=("$f")
+done
+mapfile -t pkgs < <(for f in "${lists[@]}"; do read_list "$f"; done | sort -u)
 if [[ ${#pkgs[@]} -eq 0 ]]; then
     skip "no packages listed"
 else

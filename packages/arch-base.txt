@@ -1,0 +1,24 @@
+# Plain Arch only. CachyOS ships all of these, so install.sh skips this list
+# when it detects CachyOS (ID=cachyos in /etc/os-release).
+
+# Programs the Hyprland config launches.
+alacritty                     # `terminal` in keybinds.lua, ashell update_cmd
+dolphin                       # `fileManager` in keybinds.lua
+brightnessctl                 # brightness keys in keybinds.lua
+
+# Audio. wpctl/pactl are used by keybinds.lua, autostart.lua and switch-audio-output.
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+pavucontrol                   # ashell audio_sinks_more_cmd
+
+# Used by the ashell config.
+pacman-contrib                # `checkupdates` in ashell check_cmd
+
+# Session and desktop basics.
+sddm                          # login manager; enable with: sudo systemctl enable sddm
+polkit
+qt6-wayland
+noto-fonts
+noto-fonts-emoji
