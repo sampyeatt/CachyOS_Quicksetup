@@ -14,6 +14,7 @@ hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("spotify-launcher"))
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("webstorm"))
 hl.bind(mainMod .. " + G", hl.dsp.exec_cmd("steam"))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd("vesktop"))
+hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("bambustudio"))
 
 -- Macros
 

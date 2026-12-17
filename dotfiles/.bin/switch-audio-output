@@ -1,8 +1,13 @@
 #!/usr/bin/env bash
+# Sinks are identified by stable node.name (ids from wpctl change every boot).
+# Find names with: pactl list short sinks
 
-outputs=(95 103)
+outputs=(
+	alsa_output.usb-SteelSeries_Arctis_Nova_Pro_Wireless-00.analog-stereo
+	alsa_output.usb-Focusrite_Scarlett_Solo_USB_Y7A8TBD17CD522-00.HiFi__Line__sink
+)
 presets=(NovaPro Eris3-5)
-current=$(wpctl status | awk '/\*.*[0-9]+\./ {gsub(/\./, "", $3); print $3; exit}')
+current=$(pactl get-default-sink)
 
 next=0
 for i in "${!outputs[@]}"; do
@@ -12,4 +17,4 @@ for i in "${!outputs[@]}"; do
 	fi
 done
 
-wpctl set-default "${outputs[$next]}" | easyeffects -l "${presets[$next]}"
+pactl set-default-sink "${outputs[$next]}" && easyeffects -l "${presets[$next]}"
